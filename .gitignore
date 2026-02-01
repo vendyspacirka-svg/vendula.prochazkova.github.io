@@ -1,0 +1,5 @@
+# Ignore system files and IDE settings
+.vscode/
+*.DS_Store
+Thumbs.db
+node_modules/
